@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
-  images: { formats: ["image/avif", "image/webp"], qualities: [60, 70, 75, 78, 80, 85] },
+  images: { loader: "custom", loaderFile: "./src/lib/image-loader.ts" },
   transpilePackages: ["three"],
   turbopack: {
     rules: {
