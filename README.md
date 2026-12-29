@@ -54,3 +54,7 @@ when `html.anim` is set by the boot script).
 
 `tools/with-server.mjs <script>` starts the production server and runs: `tools/test.mjs` (all routes: console errors, broken images,
 horizontal overflow, screenshots), `tools/interact.mjs` (25 functional checks), `tools/scroll.mjs` (section screenshots).
+
+---
+
+Built by [Eslam Raafat](https://new-portfolio-ashy-xi.vercel.app), freelance frontend developer in Egypt.

@@ -72,6 +72,7 @@ export default function SiteFooter() {
         <div className="eyebrow flex flex-col justify-between gap-3 border-t border-white/10 py-6 text-[#9b9a90] md:flex-row">
           <span>© {new Date().getFullYear()} <Wordmark className="!text-[0.8rem] !align-baseline" /> — {u("footer.rights")}</span>
           <span>{u("footer.credit")}</span>
+          <a href="https://new-portfolio-ashy-xi.vercel.app" rel="author" target="_blank" className="u-link"><bdi dir="ltr">Built by Eslam Raafat</bdi></a>
         </div>
       </div>
     </footer>
